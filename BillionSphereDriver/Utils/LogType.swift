@@ -1,0 +1,38 @@
+import Foundation
+
+public enum LogType: String {
+  case networking = "🌐 [Networking]"
+  case core = "📝 [Info]"
+  case apiUrl = "📟 [API URL]"
+  case inputParamenters = "📩 Input Parameters"
+  case response = "💎 Response"
+  case error = "❌ Error"
+  case authToken = "🔑 [Auth Token]"
+  case deviceToken = "🛡 [Device Token]"
+}
+
+public struct PrintLogger {
+  public static func log(type: LogType, message: String) {
+    #if DEBUG
+    print("[Subzillo] \(type.rawValue) \(message)\n")
+    #endif
+  }
+
+  public static func modelLog<T: Encodable>(_ data: T, type: LogType, isInput: Bool = true) {
+    #if DEBUG
+    print("[Subzillo] \(type.rawValue): \n\(data.encodePrint().orEmpty)\n")
+    if !isInput {
+      print("-------------------------------------------------------------------------------------------------------\n")
+    }
+    #endif
+  }
+    public static func dictionaryLog(_ dict: [String: Any], type: LogType) {
+        #if DEBUG
+        print("[Subzillo] \(type.rawValue):")
+        for (key, value) in dict {
+            print("\(key): \(value)")
+        }
+        print("\n---------------------------------------------------\n")
+        #endif
+    }
+}

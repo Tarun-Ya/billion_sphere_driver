@@ -1,0 +1,125 @@
+/* 
+  Localizable.strings
+  SwiftUI_project_setup
+
+  Created by KSMACMINI-019 on 09/09/25.
+  
+*/
+
+//Splash
+"One place for\n all your subscriptions" = "One place for\n all your subscriptions";
+
+//Login
+"Welcome to" = "Welcome to";
+"You're not logged in" = "You're not logged in";
+"Sign in to your Subzillo account" = "Sign in to your Subzillo account";
+"Log In" = "Log In";
+"Continue with Google" = "Continue with Google";
+"By continuing, you agree to our Terms of Service and Privacy Policy" = "By continuing, you agree to our Terms of Service and Privacy Policy";
+"Privacy Policy" = "Privacy Policy";
+"Terms of Service" = "Terms of Service";
+"Enter your phone number" = "Enter your phone number";
+"Login your account using your preferred method" = "Login your account using your preferred method";
+"or" = "or";
+"Continue with Microsoft" = "Continue with Microsoft";
+"Enter your email address" = "Enter your email address";
+"Phone Number" = "Phone Number";
+
+//Terms and conditions and privacy policy
+"Share" = "Share";
+
+//Currency and number bottom sheet
+"search" = "search";
+"Search country" = "Search country";
+"Search currency" = "Search currency";
+"Select your Country" = "Select your Country";
+
+//Otp verification
+"Verify Phone Number" = "Verify Phone Number";
+"We send a code to your phone number" = "We send a code to your phone number";
+"We send a code to your email" = "We send a code to your email";
+"Enter validation code" = "Enter validation code";
+"Verify Email Address" = "Verify Email Address";
+"Verify Email" = "Verify Email";
+"Resend code in" = "Resend code in";
+"Didn't receive the code?" = "Didn't receive the code?";
+"Resend Code" = "Resend Code";
+"Change number" = "Change number";
+"Change email" = "Change email";
+
+//Otp Success
+"Phone Number Verified" = "Phone Number Verified";
+"Email Verified" = "Email Verified";
+
+//signup
+"Full Name" = "Full Name";
+"Enter your full name" = "Enter your full name";
+"Email" = "Email";
+"name@example.com" = "name@example.com";
+"Family Member" = "Family Member";
+"Family Nickname" = "Family Nickname";
+"Nickname" = "Nickname";
+"Family Member phone number" = "Family Member phone number";
+"Color (To distinguish color family subscriptions)" = "Color (To distinguish color family subscriptions)";
+"Finish Sign Up" = "Finish Sign Up";
+
+//Signup success
+"Account created successfully" = "Account created successfully";
+"Quick tip" = "Quick tip";
+"Start by adding your first subscription to see how Subzillo helps you stay organized." = "Start by adding your first subscription to see how Subzillo helps you stay organized.";
+
+//Onboarding
+"Manage your and your family's subscriptions in one place" = "Manage your and your family's subscriptions in one place";
+"Track Netflix, Spotify, gym memberships, and more in one organized dashboard. Never lose track again." = "Track Netflix, Spotify, gym memberships, and more in one organized dashboard. Never lose track again.";
+"Skip Onboarding" = "Skip Onboarding";
+"Lets Go!" = "Lets Go!";
+"Next" = "Next";
+"More than 30" = "More than 30";
+"Less than $50" = "Less than $50";
+"Less than $150" = "Less than $150";
+"More than $150" = "More than $150";
+"Tell us about yourself" = "Tell us about yourself";
+"How many subscriptions do you have?" = "How many subscriptions do you have?";
+"How much you spend on subscription monthly?" = "How much you spend on subscription monthly?";
+"Your payment currency" = "Your payment currency";
+
+//Change mobile number bottom sheet
+"Change mobile number" = "Change mobile number";
+"Update" = "Update";
+
+//VoiceCommandView
+"Add by Voice" = "Add by Voice";
+"in Ut laoreet porta at, nec facilisi" = "in Ut laoreet porta at, nec facilisi";
+"Transcript will be appeared here" = "Transcript will be appeared here";
+"How it work?" = "How it work?";
+"Press & Hold to Speak, remove finger to pause, submit when you finish." = "Press & Hold to Speak, remove finger to pause, submit when you finish.";
+"Submit" = "Submit";
+"Discard" = "Discard";
+
+//AddSubscriptions List View
+"Add subscription" = "Add subscription";
+"Choose how you'd like to add your subscription" = "Choose how you'd like to add your subscription";
+"Smart Assistant" = "Smart Assistant";
+"Conversational flow to guide and confirm details" = "Conversational flow to guide and confirm details";
+"Connect Email" = "Connect Email";
+"Upload Screenshot" = "Upload Screenshot";
+"Manual Entry" = "Manual Entry";
+"Upload Bank Notification" = "Upload Bank Notification";
+"Try voice recording for the fastest way to add multiple subscriptions at once." = "Try voice recording for the fastest way to add multiple subscriptions at once.";
+
+//WelcomeHomeView
+"Track all your subscriptions in one place" = "Track all your subscriptions in one place";
+"You are in the free plan" = "You are in the free plan";
+"Upgrade Today" = "Upgrade Today";
+"No subscriptions yet" = "No subscriptions yet";
+"Add your first subscription to start tracking your recurring payments" = "Add your first subscription to start tracking your recurring payments";
+"Add Subscription by AI Agent" = "Add Subscription by AI Agent";
+"Upload Image" = "Upload Image";
+"Pro tip" = "Pro tip";
+"Start with your most expensive subscriptions first. Connect your email to automatically find more." = "Start with your most expensive subscriptions first. Connect your email to automatically find more.";
+
+//SubscriptionsView
+"Your subscriptions" = "Your subscriptions";
+"Here's your subscription overview" = "Here's your subscription overview";
+"List View" = "List View";
+"Calendar" = "Calendar";

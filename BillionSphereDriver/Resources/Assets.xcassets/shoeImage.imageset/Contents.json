@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "shoeImage.jpg",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
